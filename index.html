@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vasto — Proyecto y Dirección de Obra</title>
+<meta name="description" content="Vasto. Arq. Tomás Smachetti y Arq. Victoria Arminio. Proyecto, dirección de obra y diseño de casas.">
+<meta property="og:title" content="Vasto — Proyecto y Dirección de Obra">
+<meta property="og:description" content="Cada decisión se sostiene en el plano y en la obra.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#EDEDEB">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231B1B19'/%3E%3Ctext x='16' y='23' font-family='Helvetica,Arial' font-size='17' fill='%23EDEDEB' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip" href="#servicios">Ir al contenido</a>
+
+<nav class="pill" aria-label="Secciones">
+  <a href="#inicio" class="pill__brand">Vasto</a>
+  <span class="pill__dot" aria-hidden="true"></span>
+  <a href="#equipo">Quiénes somos</a>
+  <span class="pill__dot" aria-hidden="true"></span>
+  <a href="#servicios">Qué hacemos</a>
+  <span class="pill__dot" aria-hidden="true"></span>
+  <a href="#proceso">Cómo trabajamos</a>
+  <span class="pill__dot" aria-hidden="true"></span>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<main>
+
+  <!-- 01 · INICIO -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="hero__inner">
+      <div class="hero__text">
+        <h1 class="hero__title" id="hero-title">
+          Vasto.<br>
+          <span>Cada decisión se sostiene en el plano y en la obra.</span>
+        </h1>
+        <p class="hero__sub">
+          Proyecto y dirección de obra. Arquitectura y diseño para casas que se construyen una sola vez.
+        </p>
+        <p class="hero__firma">Arq. Tomás Smachetti · Arq. Victoria Arminio · Egresados de FADU</p>
+      </div>
+      <figure class="hero__portrait">
+        <img src="img/vosotros.jpg" alt="Tomás Smachetti y Victoria Arminio">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 02 · EQUIPO -->
+  <section class="equipo" id="equipo" aria-labelledby="equipo-title">
+    <div class="equipo__inner">
+      <div class="equipo__head">
+        <h2 class="equipo__title" id="equipo-title">Quiénes somos.</h2>
+        <p class="equipo__sub">Egresados de FADU. Proyecto y dirección de obra.</p>
+      </div>
+      <div class="equipo__grid">
+        <figure class="equipo__card">
+          <img src="img/tomas.jpg" alt="Arq. Tomás Smachetti">
+          <figcaption>Arq. Tomás Smachetti</figcaption>
+        </figure>
+        <figure class="equipo__card">
+          <img src="img/victoria.jpg" alt="Arq. Victoria Arminio">
+          <figcaption>Arq. Victoria Arminio</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 · SERVICIOS -->
+  <section class="bloque" id="servicios" aria-labelledby="servicios-title">
+    <div class="bloque__inner">
+      <div class="bloque__head">
+        <h2 class="bloque__title" id="servicios-title">Qué hacemos.</h2>
+        <p class="bloque__sub">De la primera decisión a la entrega.</p>
+      </div>
+      <ol class="lista" id="lista-servicios"></ol>
+    </div>
+  </section>
+
+  <!-- 03 · PROCESO -->
+  <section class="bloque" id="proceso" aria-labelledby="proceso-title">
+    <div class="bloque__inner">
+      <div class="bloque__head">
+        <h2 class="bloque__title" id="proceso-title">Cómo trabajamos.</h2>
+        <p class="bloque__sub">Tres momentos. Un solo interlocutor.</p>
+      </div>
+      <ol class="lista" id="lista-proceso"></ol>
+    </div>
+  </section>
+
+  <!-- 04 · CONTACTO -->
+  <section class="contacto" id="contacto" aria-labelledby="contacto-title">
+    <h2 class="contacto__title" id="contacto-title">¿Tenés el <span>terreno</span>?</h2>
+    <p class="contacto__sub">Contame dónde está y qué querés construir. Empezamos por ahí.</p>
+
+    <div class="contacto__box">
+      <form class="form" id="form-contacto">
+        <label class="form__field">
+          <span>Nombre</span>
+          <input type="text" name="nombre" autocomplete="name" placeholder="Tu nombre">
+        </label>
+        <label class="form__field">
+          <span>Email o WhatsApp</span>
+          <input type="text" name="contacto" autocomplete="email" placeholder="tu@email.com o 11 ..." required>
+        </label>
+        <label class="form__field">
+          <span>Barrio o localidad</span>
+          <input type="text" name="barrio" placeholder="Dónde está el terreno">
+        </label>
+        <label class="form__field">
+          <span>Qué querés hacer</span>
+          <input type="text" name="proyecto" placeholder="Casa, reforma, ampliación…">
+        </label>
+        <label class="form__field form__field--full">
+          <span>Mensaje</span>
+          <textarea name="mensaje" rows="3" placeholder="Contame un poco el proyecto"></textarea>
+        </label>
+        <div class="form__actions">
+          <button class="form__submit" type="submit">Escribir</button>
+          <p class="form__note" id="form-note">Se abre tu mail con el mensaje ya armado.</p>
+        </div>
+      </form>
+
+      <div class="contacto__side">
+        <span class="contacto__side-label">O directo</span>
+        <ul class="contacto__links">
+          <li><a id="link-mail" href="#">—</a></li>
+          <li><a id="link-wa" href="#" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a id="link-ig" href="#" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="year">2026</span> Vasto</span>
+  <span class="foot__credit">Diseño y criterio — TALLER.ZZ</span>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
