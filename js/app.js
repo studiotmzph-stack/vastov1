@@ -4,12 +4,6 @@
   const mail = document.getElementById("link-mail");
   if (mail) { mail.textContent = ESTUDIO.email; mail.href = "mailto:" + ESTUDIO.email; }
 
-  const wa = document.getElementById("link-wa");
-  if (wa) {
-    wa.href = "https://wa.me/" + ESTUDIO.whatsapp +
-      "?text=" + encodeURIComponent("Hola, tengo un terreno y quería consultar por un proyecto con Vasto.");
-  }
-
   const ig = document.getElementById("link-ig");
   if (ig) {
     ig.href = "https://instagram.com/" + ESTUDIO.instagram;

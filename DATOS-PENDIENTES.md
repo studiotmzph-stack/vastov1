@@ -18,7 +18,7 @@ Lo que se ve hoy en `@vasto.arqs`:
 
 | Dato | Hoy en el funnel |
 |---|---|
-| WhatsApp | `5491100000000` (placeholder) |
+| WhatsApp | **Eliminado** del funnel. Solo queda mail e Instagram. |
 | Zona de trabajo | *Buenos Aires* (inferido, confirmar) |
 | Precios por etapa | No se muestran. Definir antes de publicar. |
 | Keywords de comentario | Sin definir. Propuestas: `CASA` para diagnóstico y `VISITA` para llamada. |

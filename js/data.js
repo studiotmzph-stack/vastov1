@@ -6,12 +6,11 @@
    ============================================================ */
 
 const ESTUDIO = {
-  estudio: "Vasto",
+  estudio: "VASTO.arqs",
   arquitectos: "Arq. Tomás Smachetti · Arq. Victoria Arminio",
   base: "Buenos Aires",                 // TODO: confirmar zona de trabajo
 
   email: "vasto.arqs@gmail.com",        // del perfil
-  whatsapp: "5491100000000",            // TODO: número real, sin + ni espacios
   instagram: "vasto.arqs"               // del perfil
 };
 

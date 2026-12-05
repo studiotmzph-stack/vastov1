@@ -33,7 +33,6 @@ O arrastrar el contenido de la carpeta a la pestaña Deploy.
 
 ## Antes de publicar
 
-- [ ] WhatsApp real en `js/data.js`
 - [ ] Zona de trabajo confirmada
 - [ ] Precios por etapa (o decisión de no mostrarlos)
 - [ ] Link de Cal.com
